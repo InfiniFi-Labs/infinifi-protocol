@@ -16,6 +16,10 @@
     "name": "KEEPER_OUTLAND"
   },
   {
+    "addr": "0x4D0C1d5Cae175c92539aCf8E875b412eADB24e3f",
+    "name": "KEEPER_EMISSION"
+  },
+  {
     "addr": "0x383965940c950008a4B67BfaA477Fdf6AC91a7F7",
     "name": "PAUSER_1"
   },
