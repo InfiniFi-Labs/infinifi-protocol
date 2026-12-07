@@ -4,6 +4,10 @@
     "name": "DEPLOYER"
   },
   {
+    "addr": "0xcE96fE7Eb7186E9F894DE7703B4DF8ea60E2dD77",
+    "name": "DEPLOYER_ESWAK"
+  },
+  {
     "addr": "0xA11Ce67cD9AD7295948A681617aA81E0523E0679",
     "name": "ALICE"
   },
@@ -12,8 +16,28 @@
     "name": "TEAM_MULTISIG"
   },
   {
+    "addr": "0x579B18E60d0245c0F66Fa9463610b15E226Ae8FD",
+    "name": "FOUNDATION_MULTISIG"
+  },
+  {
+    "name": "TIMELOCK_FOUNDATION",
+    "addr": "0xBAfdc42C84Da2A79C5e72F25F610D84452e8d527"
+  },
+  {
     "addr": "0x612D2350E696c71ad5f043f2f4522484C7CA2B9a",
     "name": "KEEPER_OUTLAND"
+  },
+  {
+    "addr": "0x25C3e012Ec7fbA1C1715c5aE85d4b4F22Cac0861",
+    "name": "KEEPER_SWAP_KMS"
+  },
+  {
+    "addr": "0x0f016AD221a4dd49b54D3ee048918410a4fa2789",
+    "name": "KEEPER_OUTLAND_KMS"
+  },
+  {
+    "name": "HELPER_MILKBAR",
+    "addr": "0xB16B00B55b8341e6a113545FEE0b0928F6d111C7"
   },
   {
     "addr": "0x383965940c950008a4B67BfaA477Fdf6AC91a7F7",
@@ -196,7 +220,23 @@
     "addr": "0x456AB33F76D4Fdc9521711E10F6325A400410DbE"
   },
   {
+    "name": "INFI_EMISSION_SENDER",
+    "addr": "0xf98cD7389F1db5bb9e89E129DDF478da94Aa91BF"
+  },
+  {
     "name": "GATEWAY_IMPLEMENTATION_V2",
     "addr": "0x7954D563cbD9ee121a77805BCe5fe3c44F296D33"
+  },
+  {
+    "name": "RWA_RATE_MANAGER",
+    "addr": "0xCfdD5c03D640e4ecEF25f32C12411f71B976A4F5"
+  },
+  {
+    "name": "FARM_IPOR",
+    "addr": "0xc39fb0D8597adDB96Ab599eCA23a1556De17Bfe3"
+  },
+  {
+    "name": "FARM_IPOR_ESCROW",
+    "addr": "0x1596De3c069BC725bE934EAD54e48aa2149A34c1"
   }
 ]

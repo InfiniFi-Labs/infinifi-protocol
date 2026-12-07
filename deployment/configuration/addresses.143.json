@@ -4,6 +4,10 @@
     "name": "DEPLOYER"
   },
   {
+    "addr": "0xcE96fE7Eb7186E9F894DE7703B4DF8ea60E2dD77",
+    "name": "DEPLOYER_ESWAK"
+  },
+  {
     "addr": "0xA11Ce67cD9AD7295948A681617aA81E0523E0679",
     "name": "ALICE"
   },
@@ -22,6 +26,18 @@
   {
     "addr": "0x6c0D4a986571b3235fB0c565f40ed99026412fa5",
     "name": "KEEPER_SWAP"
+  },
+  {
+    "addr": "0x25C3e012Ec7fbA1C1715c5aE85d4b4F22Cac0861",
+    "name": "KEEPER_SWAP_KMS"
+  },
+  {
+    "addr": "0x0f016AD221a4dd49b54D3ee048918410a4fa2789",
+    "name": "KEEPER_OUTLAND_KMS"
+  },
+  {
+    "name": "HELPER_MILKBAR",
+    "addr": "0xB16B00B55b8341e6a113545FEE0b0928F6d111C7"
   },
   {
     "addr": "0x383965940c950008a4B67BfaA477Fdf6AC91a7F7",

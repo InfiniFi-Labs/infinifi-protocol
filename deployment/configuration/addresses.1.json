@@ -4,6 +4,14 @@
     "name": "DEPLOYER"
   },
   {
+    "addr": "0xcE96fE7Eb7186E9F894DE7703B4DF8ea60E2dD77",
+    "name": "DEPLOYER_ESWAK"
+  },
+  {
+    "name": "ALICE",
+    "addr": "0xA11Ce67cD9AD7295948A681617aA81E0523E0679"
+  },
+  {
     "addr": "0x0000000000000000000000000000000000000000",
     "name": "ZERO_ADDRESS"
   },
@@ -66,6 +74,10 @@
   {
     "addr": "0x0f016AD221a4dd49b54D3ee048918410a4fa2789",
     "name": "KEEPER_OUTLAND_KMS"
+  },
+  {
+    "name": "HELPER_MILKBAR",
+    "addr": "0xB16B00B55b8341e6a113545FEE0b0928F6d111C7"
   },
   {
     "addr": "0x383965940c950008a4B67BfaA477Fdf6AC91a7F7",
@@ -340,6 +352,10 @@
     "addr": "0xE5725fADc248aa7090F1bb603eb5654753ECb5d9"
   },
   {
+    "name": "INFI_EMISSION_SENDER",
+    "addr": "0x8B890efD6Ba1E78B9B8C2d40d7feE44eD6ad78CC"
+  },
+  {
     "addr": "0x12b004719fb632f1E7c010c6F5D6009Fb4258442",
     "name": "LOCKED_POSITION_TOKEN_1"
   },
@@ -474,6 +490,10 @@
   {
     "addr": "0x1EA9F98cc9F22e67279EdFecb6c3A5950FeF1585",
     "name": "ORACLE_INFI"
+  },
+  {
+    "name": "ORACLE_AUSD",
+    "addr": "0xB245378109eb30e957D0E7400E6E3112F86b3587"
   },
   {
     "addr": "0x49FA678BB8B2F5F8089493a6f93e1bb8500FF853",
@@ -1092,6 +1112,10 @@
     "addr": "0x4a17ed3Fb3D8768B2A05Db6F1d1CFAE108c6Be44"
   },
   {
+    "name": "FARM_AGORA_AUSD",
+    "addr": "0x98aAb96DbF1A9Ff0700de20885a637740791eaA9"
+  },
+  {
     "name": "AFTER_MINT_HOOK_PRIORITY",
     "addr": "0x20f1B8FB379d4cc07b917C68Ee855a1F35ef3Ed6"
   },
@@ -1102,5 +1126,9 @@
   {
     "name": "FARM_MORPHO_ROCKAWAYX",
     "addr": "0x149fC03599bE3B8eb9d24cDA01C83C69cF3F1980"
+  },
+  {
+    "name": "FARM_ERC4626_FLEXMEOW_LENDER",
+    "addr": "0xf4Fb7232840C477e77EC455E955F7811Ea56A721"
   }
 ]

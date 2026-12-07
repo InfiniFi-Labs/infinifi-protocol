@@ -4,6 +4,10 @@
     "name": "DEPLOYER"
   },
   {
+    "addr": "0xcE96fE7Eb7186E9F894DE7703B4DF8ea60E2dD77",
+    "name": "DEPLOYER_ESWAK"
+  },
+  {
     "addr": "0x0000000000000000000000000000000000000000",
     "name": "ZERO_ADDRESS"
   },

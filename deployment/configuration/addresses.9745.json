@@ -1,0 +1,350 @@
+[
+  {
+    "addr": "0xdecaDAc8778D088A30eE811b8Cc4eE72cED9Bf22",
+    "name": "DEPLOYER"
+  },
+  {
+    "addr": "0x0000000000000000000000000000000000000000",
+    "name": "ZERO_ADDRESS"
+  },
+  {
+    "addr": "0x80608f852D152024c0a2087b16939235fEc2400c",
+    "name": "TEAM_MULTISIG"
+  },
+  {
+    "addr": "0x88eafBd5DbFB9bEc1c473C89A465895E38341c12",
+    "name": "KEEPER_SWAP"
+  },
+  {
+    "addr": "0x3E731b177b3C4F04B40d90fA74290D683CC1281b",
+    "name": "KEEPER_REBALANCE"
+  },
+  {
+    "addr": "0x383965940c950008a4B67BfaA477Fdf6AC91a7F7",
+    "name": "PAUSER_1"
+  },
+  {
+    "addr": "0xd53Ffb2DB125015aB4D461bAD3fA959Ef1a1e685",
+    "name": "PAUSER_2"
+  },
+  {
+    "addr": "0x6ef71cA9cD708883E129559F5edBFb9d9D5C6148",
+    "name": "PAUSER_3"
+  },
+  {
+    "addr": "0x0652412777f0c1F46b1164d5cdF3295Bdf43F2f2",
+    "name": "PAUSER_4"
+  },
+  {
+    "addr": "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb",
+    "name": "ERC20_USDT0"
+  },
+  {
+    "addr": "0x6100E367285b01F48D07953803A2d8dCA5D19873",
+    "name": "ERC20_WXPL"
+  },
+  {
+    "addr": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34",
+    "name": "ERC20_USDE"
+  },
+  {
+    "addr": "0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2",
+    "name": "ERC20_SUSDE"
+  },
+  {
+    "addr": "0xC4374775489CB9C56003BF2C9b12495fC64F0771",
+    "name": "ERC20_SYRUPUSDT"
+  },
+  {
+    "addr": "0x2a52B289bA68bBd02676640aA9F605700c9e5699",
+    "name": "ERC20_WSTUSR"
+  },
+  {
+    "addr": "0x4809010926aec940b550D34a46A52739f996D75D",
+    "name": "ERC20_WSRUSD"
+  },
+  {
+    "addr": "0x5f264836CE02496CcF55D7F9AA5Cb34e34319DB5",
+    "name": "ERC20_FXSAVE"
+  },
+  {
+    "addr": "0xd1074E0AE85610dDBA0147e29eBe0D8E5873a000",
+    "name": "ERC20_PLASMAUSD"
+  },
+  {
+    "addr": "0x4Ec8f8b0F144ce1fa280B84F01Df9e353e83EC80",
+    "name": "ERC20_AUTO_PLASMAUSD"
+  },
+  {
+    "addr": "0x1DD4b13fcAE900C60a350589BE8052959D2Ed27B",
+    "name": "ERC20_FLUID_USDT0"
+  },
+  {
+    "addr": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+    "name": "ROUTER_KYBER"
+  },
+  {
+    "addr": "0x888888888889758F76e7103c6CbF23ABbF58F946",
+    "name": "ROUTER_PENDLE"
+  },
+  {
+    "addr": "0x3Ef3D8bA38EBe18DB133cEc108f4D14CE00Dd9Ae",
+    "name": "MERKL_REWARDS_DISTRIBUTOR"
+  },
+  {
+    "addr": "0x9a9Fa8338dd5E5B2188006f1Cd2Ef26d921650C2",
+    "name": "PENDLE_ORACLE"
+  },
+  {
+    "addr": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "name": "COW_SETTLEMENT"
+  },
+  {
+    "addr": "0xC92E8bdf79f0507f65a392b0ab4667716BFE0110",
+    "name": "COW_VAULT_RELAYER"
+  },
+  {
+    "addr": "0x4dE0B0fAE1544f82640fa9FBAeC44023800713DB",
+    "name": "CORE"
+  },
+  {
+    "addr": "0x132C455d1E45670b85D47c49efd3409018dCcf1b",
+    "name": "TIMELOCK_SHORT"
+  },
+  {
+    "addr": "0x0AFcd255ed12b96E8E895a4b9f8600e56c1430c1",
+    "name": "TIMELOCK_LONG"
+  },
+  {
+    "addr": "0xa5e0A9f506C5e1E2d0546161Fa81C0d4051DFc3B",
+    "name": "FARM_REGISTRY"
+  },
+  {
+    "addr": "0x669345178b85f22a79e03C11189EAaDdcC27C95C",
+    "name": "MANUAL_REBALANCER"
+  },
+  {
+    "addr": "0x626c23fE62F5C3a45fe0F1E79Ea577Bd7d134d54",
+    "name": "RECEIPT_TOKEN"
+  },
+  {
+    "addr": "0xE335ABb943EcF2d7555D0f732ecC19Ce79C39aFD",
+    "name": "STAKED_TOKEN"
+  },
+  {
+    "addr": "0x339dE4eC138522c6EcDD84888f95722a5bCE149c",
+    "name": "LOCKED_POSITION_TOKEN_1"
+  },
+  {
+    "addr": "0xF2EaE524Ed7Df36a14BdaCE170d82b3D46C71cAC",
+    "name": "LOCKED_POSITION_TOKEN_2"
+  },
+  {
+    "addr": "0x25aA72B68ABAEB62f74d5528D0eA3B79040c93A6",
+    "name": "LOCKED_POSITION_TOKEN_3"
+  },
+  {
+    "addr": "0xD2Ec0F05e3fb66745D0B3EBB93D8A4ac1A4d12a0",
+    "name": "LOCKED_POSITION_TOKEN_4"
+  },
+  {
+    "addr": "0x5f5e24db7699A9Da258ceDd7cA8c57a1874231dC",
+    "name": "LOCKED_POSITION_TOKEN_5"
+  },
+  {
+    "addr": "0x272aE9419f58AdCf6e782bad109c44873d0a96b0",
+    "name": "LOCKED_POSITION_TOKEN_6"
+  },
+  {
+    "addr": "0x25aDB383499626ADFFbc44Ef45ffc530F0DA317e",
+    "name": "LOCKED_POSITION_TOKEN_7"
+  },
+  {
+    "addr": "0x226bB6D367C863374ee30BE3BbA81f132b12dDE9",
+    "name": "LOCKED_POSITION_TOKEN_8"
+  },
+  {
+    "addr": "0xe0189B945a71C22a7E9e2DCF586575389C0Bfd1e",
+    "name": "LOCKED_POSITION_TOKEN_9"
+  },
+  {
+    "addr": "0xF11d9ff89083F37FD95711d44609f29FEd5B69A9",
+    "name": "LOCKED_POSITION_TOKEN_10"
+  },
+  {
+    "addr": "0x95d7b1E1A4aE3a8762e8A0B557536c810945E1dF",
+    "name": "LOCKED_POSITION_TOKEN_11"
+  },
+  {
+    "addr": "0x405aaE7f6F354bbB4E775F1046F37B228fFF4f15",
+    "name": "LOCKED_POSITION_TOKEN_12"
+  },
+  {
+    "addr": "0x7Ef1aD71B79fA44f05BaBfc5BBB6476147FF4ea3",
+    "name": "LOCKED_POSITION_TOKEN_13"
+  },
+  {
+    "addr": "0xBF69a4A09423e7ac37D5C7DA0cd14f277f752488",
+    "name": "UNWINDING_MODULE"
+  },
+  {
+    "addr": "0x43C1C7399c8D54a82817B4eA3F79e6f68f448d1C",
+    "name": "LOCKING_CONTROLLER"
+  },
+  {
+    "addr": "0xA4AD55daE871218d6782ab8DaafEB243183Ccdc7",
+    "name": "ACCOUNTING"
+  },
+  {
+    "addr": "0x9B5ae92EBa3C383Be073e3ff94613B2C33851282",
+    "name": "YIELD_SHARING"
+  },
+  {
+    "addr": "0x929335481bA086fD07d4a68b3669Bc39d877842A",
+    "name": "ORACLE_IUSD"
+  },
+  {
+    "addr": "0x872909744199d544D65D0433AC34136D9d6E71ad",
+    "name": "ORACLE_USDT0"
+  },
+  {
+    "addr": "0x10F8ef5d2d5537FD0B4B0176AaBE8111fd864dAB",
+    "name": "ORACLE_USDE"
+  },
+  {
+    "addr": "0x2e13c3174535883fF2F9D3c2Cd890b9041F8a19f",
+    "name": "ORACLE_PLASMAUSD"
+  },
+  {
+    "addr": "0xcb15A0EdcDDB190fb4cED6c4972D0564d6F7D4A7",
+    "name": "ORACLE_SUSDE"
+  },
+  {
+    "addr": "0x6492435AbC7b42f9Fb213969df0A32AD0994d95d",
+    "name": "ORACLE_SYRUPUSDT"
+  },
+  {
+    "addr": "0x3F9a28951c9aD929d64aa09bD654De8c39806A7d",
+    "name": "ORACLE_WSTUSR"
+  },
+  {
+    "addr": "0x7ab218b82F77d00097766b7FEA4dF95A83753524",
+    "name": "ORACLE_WSRUSD"
+  },
+  {
+    "addr": "0x2aB982944932dF7B593990c9d15AEe55a016dd03",
+    "name": "ORACLE_FXSAVE"
+  },
+  {
+    "addr": "0xd91Edc64f7d1d344C5955bA0516122ce8111bDb8",
+    "name": "ORACLE_FUSDT0"
+  },
+  {
+    "addr": "0x13dD8034601AE91d1abcEf4632083474FB043bb6",
+    "name": "ALLOCATION_VOTING"
+  },
+  {
+    "addr": "0x6F8A9Eb6516eAe5B8b3f8Cc95AE4c79F4c33Bc66",
+    "name": "MINT_CONTROLLER"
+  },
+  {
+    "addr": "0xb6931f0a698F4f40cBe0D79045dC2Ec223F2616D",
+    "name": "REDEEM_CONTROLLER"
+  },
+  {
+    "addr": "0x1b286D4c12C9F7Cc8a49836bd88d33AE804dE53d",
+    "name": "AFTER_MINT_HOOK"
+  },
+  {
+    "addr": "0x44f9499122a7434252Aa7Df727D9552c2ba9c03B",
+    "name": "BEFORE_REDEEM_HOOK"
+  },
+  {
+    "addr": "0x5fEaad299BF772505e79250Ec58E28fdfdc52777",
+    "name": "FARM_SWAP"
+  },
+  {
+    "addr": "0x7A3e701d651Aa51963A024AC328c2CceB0578692",
+    "name": "GATEWAY_IMPLEMENTATION_V3"
+  },
+  {
+    "addr": "0x64d9c2Fc3C1Bd36FEc425EdD78b67dfC5DcC98a0",
+    "name": "GATEWAY_PROXY"
+  },
+  {
+    "addr": "0x63eE810d4fc5Deff7C783532B868F6c1bFC625B9",
+    "name": "GATEWAY_PROXY_ADMIN"
+  },
+  {
+    "addr": "0xcb4416118b0f354Ed3895d1295E8C2990bdD44af",
+    "name": "EMERGENCY_WITHDRAWAL"
+  },
+  {
+    "addr": "0x2c0DfaDa99dFF7Ada03952A39302A16Be2c19fE7",
+    "name": "MINOR_ROLES_MANAGER"
+  },
+  {
+    "addr": "0x19F2410F89D098C8E1d2E39D75f3E4c6a351B076",
+    "name": "MATURED_FARM_CLEANER"
+  },
+  {
+    "addr": "0xC1FE7Faaa61e2fC60cb6fF99CF5BEedaCaeB9BAE",
+    "name": "FLUID_REWARDS_CLAIMER"
+  },
+  {
+    "addr": "0x9B3BF077757E6FDce20eF02C4D25387000396754",
+    "name": "MERKL_REWARDS_CLAIMER"
+  },
+  {
+    "addr": "0x05266d4854f87a3f3ebB55579baEa6F2DD59863c",
+    "name": "JCURVE_SMOOTHER"
+  },
+  {
+    "addr": "0x4BE546155461d097A714eF2668893b0d10CA124c",
+    "name": "FARM_AAVE_USDT0"
+  },
+  {
+    "addr": "0xb5734D97DF718F9D971054C3AC66f990e4ae2A81",
+    "name": "FARM_FLUID_USDT0"
+  },
+  {
+    "addr": "0x0a99B6F01284Be43D798C03a8834a6363511ac04",
+    "name": "FARM_FLUID_USDE"
+  },
+  {
+    "addr": "0x9F30507C264Cc6EB5bE35b18ff9AD7B4539Aa920",
+    "name": "FARM_EULER_K3_USDT0"
+  },
+  {
+    "addr": "0xaC32D46601e38d7fd9E06fdDB49ebA3eF0f6Eb25",
+    "name": "FARM_GEARBOX_USDT0"
+  },
+  {
+    "addr": "0xFA10e328BC96664cC1eD143eF5BAB64b23A3dA4F",
+    "name": "FARM_FXSAVE"
+  },
+  {
+    "addr": "0xF31eC6894758D488c053086F928461064cE5c37B",
+    "name": "FARM_AUTO_PLASMAUSD"
+  },
+  {
+    "addr": "0x6FBc446f25Ab5141C4F7E7711E52DFc0AdA407A5",
+    "name": "FARM_PENDLEV3_USDE_20260115"
+  },
+  {
+    "addr": "0x9FF50aad2e153c87D3110b2c9877713B657356bA",
+    "name": "FARM_PENDLEV3_SUSDE_20260115"
+  },
+  {
+    "addr": "0x99015000B65F98E94F219531426D7cd6d9698eeB",
+    "name": "FARM_PENDLEV3_SYRUPUSDT_20260129"
+  },
+  {
+    "addr": "0x227f2345F2e996AcD783425f0BE09647a8D6DBAc",
+    "name": "FARM_PENDLEV3_PLASMAUSD_20260129"
+  },
+  {
+    "addr": "0xA2b300C5D0e9250F646B20ec924efaD36d19Ed91",
+    "name": "FARM_PENDLEV3_FLUIDUSDT0_20260226"
+  }
+]

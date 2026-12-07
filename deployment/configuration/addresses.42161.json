@@ -3,6 +3,10 @@
 		"addr": "0xA11Ce67cD9AD7295948A681617aA81E0523E0679",
 		"name": "DEPLOYER"
 	},
+  {
+    "addr": "0xcE96fE7Eb7186E9F894DE7703B4DF8ea60E2dD77",
+    "name": "DEPLOYER_ESWAK"
+  },
 	{
 		"addr": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
 		"name": "ERC20_USDC"
