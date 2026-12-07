@@ -76,6 +76,10 @@
     "name": "KEEPER_OUTLAND_KMS"
   },
   {
+    "addr": "0x4D0C1d5Cae175c92539aCf8E875b412eADB24e3f",
+    "name": "KEEPER_INFI_EMISSIONS"
+  },
+  {
     "name": "HELPER_MILKBAR",
     "addr": "0xB16B00B55b8341e6a113545FEE0b0928F6d111C7"
   },
@@ -118,6 +122,10 @@
   {
     "addr": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
     "name": "ERC20_USDC"
+  },
+  {
+    "addr": "0xC3AaCb558aFB635307B66FDb405188138576fc4c",
+    "name": "ERC20_PALPHA"
   },
   {
     "addr": "0xdC035D45d973E3EC169d2276DDab16f1e407384F",
@@ -1130,5 +1138,13 @@
   {
     "name": "FARM_ERC4626_FLEXMEOW_LENDER",
     "addr": "0xf4Fb7232840C477e77EC455E955F7811Ea56A721"
+  },
+  {
+    "name": "FARM_PALPHA",
+    "addr": "0xda450CBF8AB4B05eDAe01d95f8f9aBF3db4F1B5b"
+  },
+  {
+    "name": "FARM_PALPHA_ESCROW",
+    "addr": "0x36Af17FB7818C1c611340cAAAe6adbB7B72a8452"
   }
 ]
