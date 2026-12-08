@@ -32,6 +32,10 @@
     "name": "KEEPER_SWAP_KMS"
   },
   {
+    "addr": "0x4D0C1d5Cae175c92539aCf8E875b412eADB24e3f",
+    "name": "KEEPER_INFI_EMISSIONS"
+  },
+  {
     "addr": "0x0f016AD221a4dd49b54D3ee048918410a4fa2789",
     "name": "KEEPER_OUTLAND_KMS"
   },

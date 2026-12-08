@@ -3,7 +3,7 @@
     "TEAM_MULTISIG"
   ],
   "PAUSE": [
-    "DEPLOYER",
+    "DEPLOYER_ESWAK",
     "PAUSER_1",
     "PAUSER_2",
     "PAUSER_3"
@@ -41,7 +41,6 @@
   ],
   "FARM_SWAP_CALLER": [
     "TEAM_MULTISIG",
-    "KEEPER_SWAP",
     "KEEPER_SWAP_KMS"
   ],
   "ORACLE_MANAGER": [
@@ -52,7 +51,6 @@
   ],
   "OUTLAND_KEEPER": [
     "TEAM_MULTISIG",
-    "KEEPER_OUTLAND",
     "KEEPER_OUTLAND_KMS"
   ],
   "WHITELIST_MANAGER": [

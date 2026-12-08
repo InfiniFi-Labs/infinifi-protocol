@@ -1146,5 +1146,13 @@
   {
     "name": "FARM_PALPHA_ESCROW",
     "addr": "0x36Af17FB7818C1c611340cAAAe6adbB7B72a8452"
+  },
+  {
+    "name": "FARM_CREDI",
+    "addr": "0x20eE3321405A2F30e94Cce419f3FE3135F7444fF"
+  },
+  {
+    "name": "FARM_CREDI_ESCROW",
+    "addr": "0x238C9C4A76F360F65e9A0Db95CC3B1C87b192779"
   }
 ]
