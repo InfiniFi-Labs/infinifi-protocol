@@ -252,6 +252,18 @@
     "name": "ERC20_USDG"
   },
   {
+    "addr": "0xCA70447CC031FBF26a1fF668EcFC01e1c13FE726",
+    "name": "ERC20_MZUSD"
+  },
+  {
+    "addr": "0xE17cc37756030953702B6BE1191D5D392A4A4bB0",
+    "name": "ERC20_MSONRE"
+  },
+  {
+    "addr": "0x0C823D8074b3c5b1BF39A49007c6459fF2b5f24e",
+    "name": "MEZZ_ONRE_ISSUANCE_VAULT"
+  },
+  {
     "addr": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
     "name": "ERC20_DAI"
   },
@@ -1162,5 +1174,13 @@
   {
     "name": "HELPER_REUSD_SWAP",
     "addr": "0x63344f7c5c3f64eE178508500DFBe0b785341121"
+  },
+  {
+    "name": "FARM_MEZZ_ONRE",
+    "addr": "0xEA1CE66804441f7004822aE51F03C853743b25e0"
+  },
+  {
+    "name": "FARM_MEZZ_ONRE_ESCROW",
+    "addr": "0x2c74C1766254Cf9ec3acbE1768A0021CD6e14e8E"
   }
 ]
