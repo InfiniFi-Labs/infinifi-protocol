@@ -40,6 +40,10 @@
     "name": "KEEPER_OUTLAND_KMS"
   },
   {
+    "addr": "0x7BE461B12407F22196a80A85e6C897D1cEbcb891",
+    "name": "KEEPER_LOSS_KMS"
+  },
+  {
     "name": "HELPER_MILKBAR",
     "addr": "0xB16B00B55b8341e6a113545FEE0b0928F6d111C7"
   },
@@ -233,7 +237,11 @@
   },
   {
     "name": "RWA_RATE_MANAGER",
-    "addr": "0xCfdD5c03D640e4ecEF25f32C12411f71B976A4F5"
+    "addr": "0x0000000024089b93Cd108599D56F63cAC6D78fD0"
+  },
+  {
+    "name": "HELPER_RWA_ESCROW_RATE_MANAGER",
+    "addr": "0x000000003E8952cB16d9446d9Bb4A8cAF312b513"
   },
   {
     "name": "FARM_IPOR",

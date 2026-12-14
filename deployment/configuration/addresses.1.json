@@ -84,6 +84,10 @@
     "addr": "0xB16B00B55b8341e6a113545FEE0b0928F6d111C7"
   },
   {
+    "name": "HELPER_RWA_ESCROW_RATE_MANAGER",
+    "addr": "0x000000003E8952cB16d9446d9Bb4A8cAF312b513"
+  },
+  {
     "addr": "0x383965940c950008a4B67BfaA477Fdf6AC91a7F7",
     "name": "PAUSER_1"
   },
@@ -1154,5 +1158,9 @@
   {
     "name": "FARM_CREDI_ESCROW",
     "addr": "0x238C9C4A76F360F65e9A0Db95CC3B1C87b192779"
+  },
+  {
+    "name": "HELPER_REUSD_SWAP",
+    "addr": "0x63344f7c5c3f64eE178508500DFBe0b785341121"
   }
 ]
